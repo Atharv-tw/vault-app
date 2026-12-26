@@ -15,7 +15,7 @@ MCP server.
 Everything works offline. Your notes live in your own git repository, your
 data syncs through your own Supabase project, and no paid AI API is needed.
 
-**[Website](https://atharv-tw.github.io/vault-app/)** · [Quick start](#quick-start) · [How it works](#how-it-works) · [Commands](#commands) · [With agents](#with-agents) · [The apps](#the-apps) · [Build from source](docs/building.md)
+[Quick start](#quick-start) · [How it works](#how-it-works) · [Commands](#commands) · [With agents](#with-agents) · [The apps](#the-apps) · [Build from source](docs/building.md)
 
 ## Quick start
 

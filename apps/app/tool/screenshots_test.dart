@@ -1,6 +1,6 @@
 import 'dart:convert';
-// Draws the pictures the website uses, from made-up data and never your own:
-// it fills a store in memory, opens each page and saves it to site/img.
+// Draws the pictures of the app, from made-up data and never your own:
+// it fills a store in memory, opens each page and saves it to docs/img.
 //
 //   ../../scripts/screenshots.sh
 //
@@ -25,7 +25,7 @@ import 'package:vault_app/welcome_page.dart';
 import 'package:vault_core/vault_core.dart';
 
 const _frame = ValueKey('screenshot');
-final _out = Directory(p.join('..', '..', 'site', 'img'));
+final _out = Directory(p.join('..', '..', 'docs', 'img'));
 
 Future<void> _loadFonts() async {
   final fonts = p.join(Platform.environment['FLUTTER_ROOT']!, 'bin', 'cache', 'artifacts', 'material_fonts');
